@@ -1,5 +1,6 @@
 Welcome to the Book-Stack wiki!
 # Book Stack's functionality package structure
+All functions in this software are organized into different files which act as "folders" for functions. These functions are not organized into classes yet. let me know if you would like me to make them into classes or if you want to do it. Thanks!
 ## Book Management Tools.py
 > 1. Overdue books()
 > 1. Popular books()
