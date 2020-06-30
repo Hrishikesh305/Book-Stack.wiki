@@ -1,4 +1,6 @@
-Welcome to the Book-Stack wiki!
+Welcome to the Book-Stack wiki!<br>
+This home page is mainly intended for developers. If you are interested in how to use this software, it is not ready yet. I will make a "usage" section
+when I finish making the beta version. Till then, please wait!
 # Book Stack's functionality package structure
 All functions in this software are organized into different files which act as "folders" for functions. These functions are not organized into classes yet. let me know if you would like me to make them into classes or if you want to do it. Thanks!
 ## Book Management Tools.py
